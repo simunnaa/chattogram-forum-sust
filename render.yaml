@@ -1,0 +1,28 @@
+services:
+  - type: web
+    name: forum-example-service
+    runtime: node
+    plan: free
+    region: singapore
+    buildCommand: npm ci --prefix backend --omit=dev && npm ci --prefix frontend --include=dev && npm run build
+    startCommand: node scripts/check-production.mjs && npm run indexes && npm start
+    healthCheckPath: /health/ready
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: NODE_VERSION
+        value: "24.22.1"
+      - key: MONGO_URI
+        sync: false
+      - key: CLIENT_ORIGIN
+        sync: false
+      - key: SESSION_SECRET
+        generateValue: true
+      - key: COOKIE_SECURE
+        value: "true"
+      - key: TRUST_PROXY
+        value: "1"
+      - key: MEDIA_STORAGE
+        value: mongodb
+      - key: ALLOW_DEMO_SEED
+        value: "false"

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://forum.example.org/</loc></url>
+  <url><loc>https://forum.example.org/about</loc></url>
+  <url><loc>https://forum.example.org/advisors</loc></url>
+  <url><loc>https://forum.example.org/executive-committee</loc></url>
+  <url><loc>https://forum.example.org/members</loc></url>
+  <url><loc>https://forum.example.org/alumni</loc></url>
+  <url><loc>https://forum.example.org/events-notices</loc></url>
+  <url><loc>https://forum.example.org/gallery</loc></url>
+  <url><loc>https://forum.example.org/contact</loc></url>
+  <url><loc>https://forum.example.org/developer</loc></url>
+  <url><loc>https://forum.example.org/privacy</loc></url>
+</urlset>

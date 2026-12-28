@@ -1,0 +1,37 @@
+{
+  "name": "chattogram-forum-api",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Chattogram Forum, SUST — Express and MongoDB API",
+  "type": "commonjs",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "node --test --test-concurrency=1 tests/*.test.js",
+    "test:unit": "node --test tests/validation.test.js",
+    "create-admin": "node scripts/createAdmin.js",
+    "seed": "node scripts/seed.js",
+    "indexes": "node scripts/createIndexes.js",
+    "prune": "node scripts/prune.js",
+    "migrate": "node scripts/migrateLegacy.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "express-rate-limit": "^8.7.5",
+    "helmet": "^8.3.0",
+    "jose": "6.3.0",
+    "mongoose": "^9.12.3",
+    "multer": "^2.0.2",
+    "sharp": "^0.35.6"
+  },
+  "devDependencies": {
+    "mongodb-memory-server": "^10.2.3",
+    "supertest": "^7.1.4"
+  }
+}
